@@ -1,0 +1,2 @@
+numpy>=2.2.0
+trossen_arm>=1.8.0
